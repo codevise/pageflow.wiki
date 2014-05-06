@@ -1,7 +1,5 @@
 To better understand Pageflow's configuration choices, you can run the
-single steps of the `install` generator one by one. If you'd rather
-not look behind the scenes for now, you can safely skip to the
-'Database Setup' section.
+single steps of the `install` generator one by one.
 
 Let's look at the steps one at a time.
 
