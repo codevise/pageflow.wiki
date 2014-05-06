@@ -2,6 +2,7 @@ Welcome to the Pageflow Wiki.
 
 ## Installation
 
+* [[The Install Generator in Detail]]
 * [[Setting up External Services]]
 
 ## Advanced Configuration (Coming soon)
