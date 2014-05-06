@@ -1,5 +1,3 @@
-# Setting up External Services
-
 Pageflow uses three external Services to deal with the content for the presentations.
 
   * [Amazon S3](http://aws.amazon.com/s3/) to host its Videos, Pictures and Audios.
