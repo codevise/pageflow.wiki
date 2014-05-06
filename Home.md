@@ -4,14 +4,14 @@ Welcome to the Pageflow Wiki.
 
 * [[Setting up External Services]]
 
-## Advanced Configuration
+## Advanced Configuration (Coming soon)
 
-* [[Advanced CDN Configuration]]
-* [[Setting up Routing Constraints]]
-* [[Nginx Upload Module Configuration]]
+* Advanced CDN Configuration
+* Setting up Routing Constraints
+* Nginx Upload Module Configuration
 
-## Extending Pageflow
+## Extending Pageflow (Coming soon)
 
-* [[Adding new Page Types]]
-* [[Customizing Themes for Accounts]]
-* [[Customizing Views]]
+* Adding new Page Types
+* Customizing Themes for Accounts
+* Customizing Views
