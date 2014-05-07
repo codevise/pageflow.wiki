@@ -1,3 +1,5 @@
+# Setting up External Services
+
 Pageflow uses three external Services to deal with the content for the presentations.
 
   * [Amazon S3](http://aws.amazon.com/s3/) to host its Videos, Pictures and Audios.
@@ -30,19 +32,26 @@ Hint: Its better to use dashes `-` than dots `.`. Dots can cause trouble when us
 
 ### Bucket Configuration
 
-* Add the permissions `Open/Download` for `Everyone` for both buckets.
+* Add the permissions `View` for `Everyone` for both buckets.
+  * Go to Properties -> Permission
+  * Click "Add more permissions"
+  * Selecy "Everyone" from drop-down and click "View"
+  * Save  
 * Configure static website hosting for each bucket.
-* Add a `list` permisson for `Everyone` to allow public access.
-* Grant Zencoder access to the buckets by add the [[Zencoder Bucket Policies]].
+  * Go to Properties -> Static Website Hosting  
+  * Click "Enable Static Website Hosting".
+  * Enter arbitrary string into the field "Index Document" (i.e. "foo", you can't save without this)
+  * Click "Save"
+* Grant Zencoder access to the buckets by adding the [[Zencoder Bucket Policies]].
 
 ### Bandwidth Detection
 
 Pageflow measures the download times of some static files to detect the bandwidth of the client.
 
-The following files have to be placed in the Output (`.out`) bucket:
+The following files have to be placed in the Output ("-out") bucket:
 
-  * `https://raw.githubusercontent.com/codevise/pageflow/master/app/assets/images/pageflow/bandwidth_probe_large.png`
-  * `https://raw.githubusercontent.com/codevise/pageflow/master/app/assets/images/pageflow/bandwidth_probe_small.png`.
+  * [app/assets/images/pageflow/bandwidth_probe_large.png](https://raw.githubusercontent.com/codevise/pageflow/master/app/assets/images/pageflow/bandwidth_probe_large.png)
+  * [app/assets/images/pageflow/bandwidth_probe_small.png](https://raw.githubusercontent.com/codevise/pageflow/master/app/assets/images/pageflow/bandwidth_probe_small.png).
 
 ## Zencoder
 
@@ -59,3 +68,4 @@ Create three distributions:
 
 Configure CNAMES and make sure they are used in `config/initializers/pageflow.rb` as `s3_host_alias` in production mode.
 Please see the inline docs and examples in `config/initializers/pageflow.rb`.
+
