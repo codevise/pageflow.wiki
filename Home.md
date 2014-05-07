@@ -4,6 +4,7 @@ Welcome to the Pageflow Wiki.
 
 * [[The Install Generator in Detail]]
 * [[Setting up External Services]]
+* [[Troubleshooting]]
 
 ## Advanced Configuration (Coming soon)
 
