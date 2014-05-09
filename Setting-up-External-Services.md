@@ -40,8 +40,9 @@ Hint: Its better to use dashes `-` than dots `.`. Dots can cause trouble when us
   * Click "Enable Static Website Hosting".
   * Enter arbitrary string into the field "Index Document" (i.e. "foo", you can't save without this)
   * Click "Save"
-* Grant Zencoder access to the buckets by adding the .
-  * Click "Permissions" -> "Edit bucket policy".
+* Grant Zencoder access to the buckets by adding the [[Zencoder Bucket Policies]].
+  * Go to Properties -> Permissions.
+  * Click "Edit bucket policy".
   * Copy the correct JSON snippet from [[Zencoder Bucket Policies]] (Main or Output)
   * Replace the \<main bucket\> or \<output bucket\> placeholders with the full bucket name.
   * Click "Save"
