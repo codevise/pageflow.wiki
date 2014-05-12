@@ -6,7 +6,7 @@ Pageflow is a "Rails Engine" which means it is designed to be a part of a bigger
 
 A Rails App with Pageflow requires a couple of additional applications and services:
   * A Database to store the presentations and user-accounts ([SQLite](http://www.sqlite.org/)). 
-  * Data-Storage that will hold the Images, Videos and Audios used in the presentations ([Amazon S3](http://aws.amazon.com/s3/)). 
+  * Storage that will hold the Images, Videos and Audios used in the presentations ([Amazon S3](http://aws.amazon.com/s3/)). 
   * A Service to convert the Video and Audio-File in multiple formats for different devices and browsers ([Zencoder](http://zencoder.com)). 
   * A messaging system that allows these components to communicate ([Redis](http://redis.io/) + [Resque](http://resquework.org/)).
 
