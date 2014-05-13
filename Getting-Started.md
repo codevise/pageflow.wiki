@@ -5,7 +5,7 @@ This document describes the (arguably) easiest steps to start Pageflow on a deve
 Pageflow is a "Rails Engine" which means it is designed to be a part of a bigger Ruby on Rails application.
 
 A Rails App with Pageflow requires a couple of additional applications and services:
-  * A Database to store the presentations and user-accounts ([SQLite](http://www.sqlite.org/)). 
+  * A Database to store the presentations and user-accounts ([MySQL](http://www.mysql.com/)). 
   * Storage that will hold the Images, Videos and Audios used in the presentations ([Amazon S3](http://aws.amazon.com/s3/)). 
   * A Service to convert the Video and Audio-File in multiple formats for different devices and browsers ([Zencoder](http://zencoder.com)). 
   * A messaging system that allows these components to communicate ([Redis](http://redis.io/) + [Resque](http://resquework.org/)).
@@ -21,8 +21,8 @@ Please, note that using Zencoder and AWS will result in fees. Right now there ar
 
 * Install [Ruby](https://www.ruby-lang.org/) 1.9.3 or higher
 * Install [Rails 4.0](http://rubyonrails.org/)
-* Install [SQLite](http://www.sqlite.org/)
-  * [SQLite installation](http://mislav.uniqpath.com/rails/install-sqlite3/)
+* Install [MySQL](http://www.mysql.com/)
+  * [MySQL installation](http://dev.mysql.com/usingmysql/get_started.html)
 * Install Redis
   * [Redis Quickstart Guide](http://redis.io/topics/quickstart)
 
@@ -38,10 +38,35 @@ Pageflow will be the only component in this example-application.
 ```
 
 * Set up Pageflow as described in the [readme](https://github.com/codevise/pageflow#installation).
-* Initialize the [database](https://github.com/codevise/pageflow#database-setup).
+
 
 ## Configure Pageflow
   
+* Setup up a database user for Pageflow:
+Create a user using a database tool or by using mysql from the command-line. Here we're calling the database _pretty_reports_development_ and the user _myuser_:
+```
+# mysql
+```
+```
+mysql> create database pretty_reports_development;
+mysql> grant all privileges on pretty_reports_development.*
+to 'myuser'@'localhost' identified by 'myPassword11';
+mysql> FLUSH PRIVILEGES;
+mysql> EXIT;
+```
+
+* Configure the database in `config/database.yml`
+The part marked with _development_ should look like this:
+```
+development:
+  adapter: mysql
+  database: pretty_reports_development
+  username: myuser
+  password: myPassword11
+  host: localhost
+```
+
+* Initialize the [database](https://github.com/codevise/pageflow#database-setup).
 * Configure the Storage (S3) and Encoding (Zencoder) Services as described in [[Setting up external services]]
 
 ## Start Pageflow
