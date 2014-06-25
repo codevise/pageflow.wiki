@@ -4,8 +4,8 @@ When moving your project to a newer version of the Pageflow gem, you need to mak
     $EDITOR Gemfile # Increase Pageflow version
     bundle update pageflow
 
-    rake pageflow:install:migrations # Copies pageflow migrations to db/migrate
-    rake db:migrate
+    bundle exec rake pageflow:install:migrations # Copies pageflow migrations to db/migrate
+    bundle exec rake db:migrate
 
 Now restart app.
     
