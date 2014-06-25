@@ -3,6 +3,7 @@ Welcome to the Pageflow Wiki.
 ## Installation
 
 * [[Getting Started]]
+* [[Updating Pageflow]]
 * [[The Install Generator in Detail]]
 * [[Setting up External Services]]
 * [[Troubleshooting]]
