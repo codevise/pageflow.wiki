@@ -19,5 +19,5 @@ You need to make sure the most recent migrations are applied to your database. H
     bundle exec rake pageflow:install:migrations # Copies pageflow migrations to db/migrate
     bundle exec rake db:migrate
 
-Now restart app.
+Now restart your app.
     
