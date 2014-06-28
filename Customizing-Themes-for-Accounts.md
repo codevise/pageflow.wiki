@@ -1,10 +1,12 @@
-**This documentation refers to features which will be added in pull request #45**
+**This documentation refers to features which will be added in pull request [#45](https://github.com/codevise/pageflow/pull/45)**
 
 Themes consist of stylesheets and images which alter the look of a Pageflow installation. Pageflow comes with a default theme which is registered by the `pageflow:install` generator. To add a custom theme to your application, run the following command inside your Pageflow app directory:
 
     $ rails generate pageflow:theme my_custom_theme
 
-The generator copies the default theme's assets to `app/assets/images/pageflow/themes/my_custom_theme` and `app/assets/stylesheets/pageflow/themes/my_custom_theme`. Now you have to register the theme in the Pageflow initializer:
+The generator copies the default theme's assets to `app/assets/images/pageflow/themes/my_custom_theme` and `app/assets/stylesheets/pageflow/themes/my_custom_theme`. You can now replace images, add custom styles or alter SCSS variables defined in `app/assets/stylesheets/pageflow/themes/my_custom_theme.css.scss`.
+
+Finally you have to register the theme in the Pageflow initializer:
 
     # config/initializers/pageflow.rb
     Pageflow.configure do
@@ -13,4 +15,4 @@ The generator copies the default theme's assets to `app/assets/images/pageflow/t
 
 After restarting the app server, the custom theme can be selected in the account admin form.
 
-This automatically adds `pageflow/themes/my_custom_theme.css` to the list of precompiled stylesheets.
+The theme stylesheet `pageflow/themes/my_custom_theme.css` is automatically added to the list of precompiled assets.
