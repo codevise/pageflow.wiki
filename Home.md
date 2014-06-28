@@ -14,8 +14,8 @@ Welcome to the Pageflow Wiki.
 * Setting up Routing Constraints
 * Nginx Upload Module Configuration
 
-## Extending Pageflow (Coming soon)
+## Extending Pageflow
 
-* Adding new Page Types
-* Customizing Themes for Accounts
-* Customizing Views
+* Adding new Page Types (Coming soon)
+* [Customizing Themes for Accounts]
+* [Customizing Views]
