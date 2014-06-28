@@ -4,14 +4,14 @@ Pageflow defines a couple of placeholder partial templates, which can be overwri
 
   Available local variables: `entry`
 
-  Rendered at the bottom the public entry pages. Place script snippets provided by your analytics service    
+  Rendered at the bottom of public entry pages. Place script snippets provided by your analytics service    
   in this file.
 
 * **`pageflow/entries/_header.html.erb`**
 
   Available local variables: `entry`
 
-  Define to supply a custom header template for the public entry page.
+  Define to supply a custom header template for public entry pages.
 
 * **`layouts/pageflow/_meta_tags`**
 
