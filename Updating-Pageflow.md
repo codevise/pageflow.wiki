@@ -12,7 +12,7 @@ Please always carefully review the [CHANGELOG](https://github.com/codevise/pagef
     $EDITOR Gemfile # Increase Pageflow version
     bundle update pageflow
 
-### Database Mirgations
+### Database Migrations
 
 You need to make sure the most recent migrations are applied to your database. Here's the full process
 
