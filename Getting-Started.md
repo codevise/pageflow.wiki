@@ -33,7 +33,7 @@ Now create a new rails application that will contain Pageflow. The name `pretty_
 Pageflow will be the only component in this example-application.
 
 ```
-# rails new pretty_reports
+# rails new  --database=mysql pretty_reports
 # cd pretty_reports
 ```
 
@@ -59,7 +59,7 @@ mysql> EXIT;
 The part marked with _development_ should look like this:
 ```
 development:
-  adapter: mysql
+  adapter: mysql2
   database: pretty_reports_development
   username: myuser
   password: myPassword11
