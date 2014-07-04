@@ -8,11 +8,11 @@ Welcome to the Pageflow Wiki.
 * [[Setting up External Services]]
 * [[Troubleshooting]]
 
-## Advanced Configuration (Coming soon)
+## Advanced Configuration 
 
-* Advanced CDN Configuration
-* Setting up Routing Constraints
-* Nginx Upload Module Configuration
+* [[Advanced CDN Configuration]]
+* [[Setting up Routing Constraints]]
+* Nginx Upload Module Configuration (Coming soon)
 
 ## Extending Pageflow
 
