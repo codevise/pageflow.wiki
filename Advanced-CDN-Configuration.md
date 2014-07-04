@@ -1,4 +1,4 @@
-## Using Zencoder SFTP Outputs
+### Using Zencoder SFTP Outputs
 
 In the Pageflow initializer add change the `zencoder_options` hash to include the `sftp_host` setting:
 
