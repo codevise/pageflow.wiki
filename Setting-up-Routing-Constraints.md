@@ -1,4 +1,4 @@
-**This documentation refers to features which are available in Pageflow verion 0.2.0 and above.**
+**Available as of Pageflow version 0.2.0.**
 
 When there are different CNAMES pointing to your Pageflow installation, you can restrict access to the admin interface to a single host name. That way entries can be published under different URLs while the admin interface is only available under the official domain.
 
