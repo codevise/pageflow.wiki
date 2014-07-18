@@ -1,4 +1,4 @@
-**This documentation refers to features which will be part of the next gem release and are currently only available on the `master` branch.**
+**This documentation refers to features which are available in Pageflow verion 0.2.0 and above.**
 
 When there are different CNAMES pointing to your Pageflow installation, you can restrict access to the admin interface to a single host name. That way entries can be published under different URLs while the admin interface is only available under the official domain.
 
