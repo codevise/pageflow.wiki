@@ -1,4 +1,4 @@
-**This documentation refers to features which will be part of the next gem release and are currently only available on the `master` branch.**
+**Available as of Pageflow version 0.2.0.**
 
 Themes consist of stylesheets and images which alter the look of a Pageflow installation. Pageflow comes with a default theme which is registered by the `pageflow:install` generator. To add a custom theme to your application, run the following command inside your Pageflow app directory:
 
