@@ -16,3 +16,9 @@ Finally you have to register the theme in the Pageflow initializer:
 After restarting the app server, the custom theme can be selected in the account admin form.
 
 The theme stylesheet `pageflow/themes/my_custom_theme.css` is automatically added to the list of precompiled assets.
+
+### Common Gotchas
+
+The default `application.css.scss` provided by Rails contains the statement `require_tree .`. This causes all stylesheets under `app/assets/stylesheets` to be included into `application.css` on asset precompilation. Since your custom theme is precompiled into a separate css file, this is undesirable and can even lead to "Undefined Variable" errors during precompilation.
+
+To fix the issue, simply remove the `require_tree` statement and require each file that you want to include in your `application.css` individually.
