@@ -1,4 +1,4 @@
-Pageflow can be extended by additional page types, which come as separate Ruby gems. See the individual projects' README files for instructions on how to install page types. So far the following open source page types exist:
+Pageflow can be extended by additional page types, which come as separate Ruby gems. See the individual projects' README files for instructions on how to install page types into your Pageflow application. So far the following open source page types exist:
 
 * [codevise/pageflow-before-after](https://github.com/codevise/pageflow-before-after) -
   Show two images with a draggable slider revealing either of the two. 
