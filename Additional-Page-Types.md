@@ -5,6 +5,6 @@ Pageflow can be extended by additional page types, which come as separate Ruby g
   Best fit for interactive comparison of two shots of the same scene 
   at two different times.
 
-* [codevise/pageflow-before-after](https://github.com/codevise/pageflow-external-links) -
+* [codevise/pageflow-external-links](https://github.com/codevise/pageflow-external-links) -
   Link to external sites with a horizontally scrollable list of boxes each containing
   thumbnails, a title and a description text.
