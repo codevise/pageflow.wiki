@@ -24,4 +24,5 @@ Once the pull request is merged [[update your fork|Updating your Fork]].
 
 There are some more guidelines to follow, depending on what kind of pull 
 requests you make:
+
 * [[Adding new Translation Keys]]
