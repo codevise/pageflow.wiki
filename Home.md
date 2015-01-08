@@ -20,3 +20,17 @@ Welcome to the Pageflow Wiki.
 * Creating new Page Types (Coming soon)
 * [[Customizing Themes for Accounts]]
 * [[Customizing Views]]
+
+## Contributing to Pageflow
+
+**Git Workflow**
+
+* [[Setting up a Fork]]
+* [[Creating a Pull Request]]
+* [[Reviewing a Pull Request]]
+
+**Localization**
+
+* [[Improving Translations]]
+* [[Adding Support for a new Language]]
+* [[Adding new Translation Keys]]
