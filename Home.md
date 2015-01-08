@@ -32,6 +32,5 @@ Welcome to the Pageflow Wiki.
 
 **Localization**
 
-* [[Improving Translations]]
-* [[Adding Support for a new Language]]
+* [[Editing Translations]]
 * [[Adding new Translation Keys]]
