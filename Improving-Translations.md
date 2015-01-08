@@ -1,2 +1,0 @@
-Translations can be edited directly on the 
-[pageflow-i18n](http://www.localeapp.com/projects/public?search=pageflow-i18n) project on LocaleApp. Changes are pulled into the repository by the maintainers on a regular basis. 
