@@ -6,7 +6,7 @@ To review a pull request, you need an up to date Pageflow
 application. See the README on how to install Pageflow into a new
 Rails application.
 
-    # got to your pageflow application
+    # go to your pageflow application
     $ cd my_pageflow
 
 Now edit the `Gemfile` to use the feature branch inplace of the
