@@ -9,4 +9,4 @@ Add a remote named `upstream` to be able to pull changes from the
 
     $ git remote add upstream git@github.com:codevise/pageflow.git
 
-Now you can [[update your fork|Updating a Fork]] to stay up to date.
+Now you can [[update your fork|Updating your Fork]] to stay up to date.
