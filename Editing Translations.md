@@ -8,5 +8,5 @@ If you want to help translate Pageflow to a new language:
 
 **List of LocaleApp Projects**
 
-* [pageflow](http://www.localeapp.com/projects/7559)
-* [pageflow-external-links](http://www.localeapp.com/projects/7730)
+* codevise/pageflow - [LocalApp](http://www.localeapp.com/projects/7559), [GitHub](https://github.com/codevise/pageflow)
+* codevise/pageflow-external-links - [LocaleApp](http://www.localeapp.com/projects/7730), [GitHub](https://github.com/codevise/pageflow-external-links)
