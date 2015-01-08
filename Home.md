@@ -26,6 +26,7 @@ Welcome to the Pageflow Wiki.
 **Git Workflow**
 
 * [[Setting up a Fork]]
+* [[Updating your Fork]]
 * [[Creating a Pull Request]]
 * [[Reviewing a Pull Request]]
 
