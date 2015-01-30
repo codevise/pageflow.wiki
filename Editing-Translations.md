@@ -8,10 +8,10 @@ If you want to help translate Pageflow to a new language:
 
 **List of LocaleApp Projects**
 
-* codevise/pageflow - [LocalApp](http://www.localeapp.com/projects/7829), [GitHub](https://github.com/codevise/pageflow)
-* codevise/pageflow-before-after - [LocalApp](http://www.localeapp.com/projects/7821), [GitHub](https://github.com/codevise/pageflow-before-after)
-* codevise/pageflow-chart - [LocalApp](http://www.localeapp.com/projects/7822), [GitHub](https://github.com/codevise/pageflow-chart)
-* codevise/pageflow-embedded-video - [LocalApp](http://www.localeapp.com/projects/7825), [GitHub](https://github.com/codevise/pageflow-embedded-video)
+* codevise/pageflow - [LocaleApp](http://www.localeapp.com/projects/7829), [GitHub](https://github.com/codevise/pageflow)
+* codevise/pageflow-before-after - [LocaleApp](http://www.localeapp.com/projects/7821), [GitHub](https://github.com/codevise/pageflow-before-after)
+* codevise/pageflow-chart - [LocaleApp](http://www.localeapp.com/projects/7822), [GitHub](https://github.com/codevise/pageflow-chart)
+* codevise/pageflow-embedded-video - [LocaleApp](http://www.localeapp.com/projects/7825), [GitHub](https://github.com/codevise/pageflow-embedded-video)
 * codevise/pageflow-external-links - [LocaleApp](http://www.localeapp.com/projects/7730), [GitHub](https://github.com/codevise/pageflow-external-links)
 * codevise/pageflow-panorama - [LocaleApp](http://www.localeapp.com/projects/7824), [GitHub](https://github.com/codevise/pageflow-panorama)
 * codevise/pageflow-progress-navigation-bar - [LocaleApp](http://www.localeapp.com/projects/7826), [GitHub](https://github.com/codevise/pageflow-progress-navigation-bar)
