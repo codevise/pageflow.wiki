@@ -13,5 +13,6 @@ If you want to help translate Pageflow to a new language:
 * codevise/pageflow-chart - [LocalApp](http://www.localeapp.com/projects/7822), [GitHub](https://github.com/codevise/pageflow-chart)
 * codevise/pageflow-embedded-video - [LocalApp](http://www.localeapp.com/projects/7825), [GitHub](https://github.com/codevise/pageflow-embedded-video)
 * codevise/pageflow-external-links - [LocaleApp](http://www.localeapp.com/projects/7730), [GitHub](https://github.com/codevise/pageflow-external-links)
+* codevise/pageflow-panorama - [LocaleApp](http://www.localeapp.com/projects/7825), [GitHub](https://github.com/codevise/pageflow-panorama)
 * codevise/pageflow-progress-navigation-bar - [LocaleApp](http://www.localeapp.com/projects/7826), [GitHub](https://github.com/codevise/pageflow-progress-navigation-bar)
 * codevise/pageflow-text-page - [LocaleApp](http://www.localeapp.com/projects/7823), [GitHub](https://github.com/codevise/pageflow-text-page)
