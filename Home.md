@@ -16,7 +16,7 @@ Welcome to the Pageflow Wiki.
 
 ## Extending Pageflow
 
-* [[Additional Page Types]]
+* [[List of Plugins]]
 * Creating new Page Types (Coming soon)
 * [[Customizing Themes for Accounts]]
 * [[Customizing Views]]
