@@ -1,0 +1,29 @@
+Pageflow can be extended by additional plugins, which come as separate Ruby gems. See the individual projects' README files for instructions on how to install plugins into your Pageflow application. So far the following open source page types exist:
+
+#### Page Types
+
+* [codevise/pageflow-before-after](https://github.com/codevise/pageflow-before-after)
+
+  Show two images with a draggable slider revealing either of the two.
+
+* [codevise/pageflow-chart](https://github.com/codevise/pageflow-chart)
+
+  Embed DataWrapper charts in a page.
+
+* [codevise/pageflow-embedded-video](https://github.com/codevise/pageflow-embedded-video)
+
+  Embed YouTube and Vimeo videos in a page.
+* [codevise/pageflow-external-links](https://github.com/codevise/pageflow-external-links)
+
+  Link to external sites with a horizontally scrollable list of boxes each containing
+  thumbnails, a title and a description text.
+
+* [codevise/pageflow-text-page](https://github.com/codevise/pageflow-text-page)
+
+  Room for longer texts combined with a banner image.
+
+#### Widget Types
+
+* [codevise/pageflow-progress-navigation-bar](https://github.com/codevise/pageflow-progress-navigation-bar)
+
+  An alternative navigation bar with a minimalistic design.
