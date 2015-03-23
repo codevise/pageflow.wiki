@@ -1,10 +1,10 @@
-Pageflow supports handling file uploads with the [`nginx-upload` module](https://github.com/vkholodkov/nginx-upload-module) and the [`paperclip-nginx-upload` io adapter](https://github.com/tf/paperclip-nginx-upload).
+Pageflow supports handling file uploads with the [`nginx-upload-module`](https://github.com/vkholodkov/nginx-upload-module) and the [`paperclip-nginx-upload` io adapter](https://github.com/tf/paperclip-nginx-upload).
 
 This setup allows Nginx to parse file uploads from requests and only pass paths to temporary files to the Rails application. This can take a lot of load off your Rails worker processes. 
 
 ## Example Configuration
 
-Make sure your Nginx has been compiled with the `nginx-upload` module. Then enable the `nginx-upload` module for the HTTP endpoint used by Pageflow to accept file uploads:
+Make sure your Nginx has been compiled with the `nginx-upload-module`. Then enable the `nginx-upload` module for the HTTP endpoint used by Pageflow to accept file uploads:
 
 ```
  location ~ ^/editor/entries/[0-9]+/files/ {
