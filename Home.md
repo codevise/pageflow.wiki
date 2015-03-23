@@ -12,7 +12,7 @@ Welcome to the Pageflow Wiki.
 
 * [[Advanced CDN Configuration]]
 * [[Setting up Routing Constraints]]
-* Nginx Upload Module Configuration (Coming soon)
+* [[Using the Nginx Upload Module]]
 
 ## Extending Pageflow
 
