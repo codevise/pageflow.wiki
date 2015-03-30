@@ -77,9 +77,10 @@ The required options are:
 
 * `bucket`: The name of the main S3 bucket you chose above.
 * `access_key_id`/`secret_access_key`: [IAM](http://aws.amazon.com/de/iam/) credentials that grant write access to your main bucket.
-* `s3_host_name`: The host name that shall be used on the server side to connect to the S3 REST API to upload files. The correct value depends on the region of your bucket. See the list of [S3 AWS endpoints](http://docs.aws.amazon.com/general/latest/gr/rande.html#s3_region) for more information. **Important**: Be sure NOT to enter an S3 Website endpoint (`s3-website-*.amazonaws.com`) here. Those enpoints can only be used for read access to files from your buckets.
-* `s3_host_alias`: The host name that shall be used for image urls in your published entries. This can be the hostname of some CDN you have configured to deliver files from your bucket. Even though use of a CDN is strongly recommended, you can also use an S3 Website endpoint here, as in the example above.
-* `s3_protocol`: The protocol to use for public image urls. Note that S3 Website endpoints only support `http`. 
+* `s3_host_name`: The host name that shall be used on the server side to connect to the S3 REST API to upload files. The correct value depends on the region of your bucket. See the list of [S3 AWS endpoints](http://docs.aws.amazon.com/general/latest/gr/rande.html#s3_region) for more information. 
+**Important**: Be sure NOT to enter an S3 Website endpoint (`s3-website-*.amazonaws.com`) here. Those enpoints can only be used for read access to files from your buckets.
+* `s3_host_alias`: The host name that shall be used for image URLs in your published entries. This can be the hostname of some CDN you have configured to deliver files from your bucket. Even though use of a CDN is strongly recommended, you can also use an S3 Website endpoint here, as in the example above.
+* `s3_protocol`: The protocol to use for public image URLs. Note that S3 Website endpoints only support `http`. 
 
 Refer to the [Paperclip documentation](http://www.rubydoc.info/gems/paperclip/Paperclip/Storage/S3) for a full list of supported options.
 
