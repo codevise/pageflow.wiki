@@ -56,9 +56,48 @@ The following files have to be placed in the Output ("-out") bucket:
   * [app/assets/images/pageflow/bandwidth_probe_large.png](https://raw.githubusercontent.com/codevise/pageflow/master/app/assets/images/pageflow/bandwidth_probe_large.png)
   * [app/assets/images/pageflow/bandwidth_probe_small.png](https://raw.githubusercontent.com/codevise/pageflow/master/app/assets/images/pageflow/bandwidth_probe_small.png).
 
+### Configuring Paperclip
+
+Pageflow uses the [Paperclip](https://github.com/thoughtbot/paperclip/) gem, to upload files to S3. Edit the `paperclip_s3_default_options` settings in `config/initializers/pageflow.rb`:
+
+```ruby
+  config.paperclip_s3_default_options.merge!(
+    :s3_credentials => {
+      :bucket => 'com-example-pageflow-development',
+      :access_key_id => 'xxx',
+      :secret_access_key => 'xxx',
+      :s3_host_name => 's3-eu-west-1.amazonaws.com'
+    },
+    :s3_host_alias => 'com-example-pageflow.s3-website-eu-west-1.amazonaws.com',
+    :s3_protocol => 'http'
+  )
+```
+
+The required options are:
+
+* `bucket`: The name of the main S3 bucket you chose above.
+* `access_key_id`/`secret_access_key`: [IAM](http://aws.amazon.com/de/iam/) credentials that grant write access to your main bucket.
+* `s3_host_name`: The host name that shall be used on the server side to connect to the S3 REST API to upload files. The correct value depends on the region of your bucket. See the list of [S3 AWS endpoints](http://docs.aws.amazon.com/general/latest/gr/rande.html#s3_region) for more information. **Important**: Be sure NOT to enter an S3 Website endpoint (`s3-website-*.amazonaws.com`) here. Those enpoints can only be used for read access to files from your buckets.
+* `s3_host_alias`: The host name that shall be used for image urls in your published entries. This can be the hostname of some CDN you have configured to deliver files from your bucket. Even though use of a CDN is strongly recommended, you can also use an S3 Website endpoint here, as in the example above.
+* `s3_protocol`: The protocol to use for public image urls. Note that S3 Website endpoints only support `http`. 
+
+Refer to the [Paperclip documentation](http://www.rubydoc.info/gems/paperclip/Paperclip/Storage/S3) for a full list of supported options.
+
 ## Zencoder
 
-Get your API Key from [Zencoder](https://zencoder.com) and make sure it is used in the `zencoder_options` in `config/initializers/pageflow.rb`.
+Get your API Key from [Zencoder](https://zencoder.com) and make sure it is used in the `zencoder_options` in `config/initializers/pageflow.rb`:
+
+```ruby
+  config.zencoder_options.merge!(
+    :api_key => 'xxx',
+    :output_bucket => 'com-example-pageflow-out',
+    :s3_host_alias => 'com-example-pageflow-out.s3-website-eu-west-1.amazonaws.com',
+    :s3_protocol => 'http',
+    :attachments_version => 'v1'
+  )
+```
+
+Just like in the previous section, the `s3_host_alias` and `s3_protocol` settings are used to build video and audio URLs inside your published entries. 
 
 Note that Zencoder offers a special "Integration API Key" that can be used free of charge during development. Encoded files are cropped at five seconds.
 
