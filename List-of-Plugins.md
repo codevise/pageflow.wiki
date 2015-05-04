@@ -27,3 +27,7 @@ Pageflow can be extended by additional plugins, which come as separate Ruby gems
 * [codevise/pageflow-progress-navigation-bar](https://github.com/codevise/pageflow-progress-navigation-bar)
 
   An alternative navigation bar with a minimalistic design.
+
+* [codevise/pageflow-new-pages-box](https://github.com/codevise/pageflow-new-pages-box)
+
+  Display recently added pages in an info box.
