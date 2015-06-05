@@ -18,6 +18,10 @@ Pageflow can be extended by additional plugins, which come as separate Ruby gems
   Link to external sites with a horizontally scrollable list of boxes each containing
   thumbnails, a title and a description text.
 
+* [codevise/pageflow-panorama](https://github.com/codevise/pageflow-panorama)
+
+  Embedded 360° panoramas.
+
 * [codevise/pageflow-text-page](https://github.com/codevise/pageflow-text-page)
 
   Room for longer texts combined with a banner image.
