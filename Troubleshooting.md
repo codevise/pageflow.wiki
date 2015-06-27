@@ -28,11 +28,11 @@ Some versions of Devise seem to generate a migration without a file extension. W
 
   **Solution**: Make sure Redis server is running.
 
-#### Error Message in Pageflow Editor during Upload Step
+#### Error Message in Pageflow Editor during Image Upload Step
 
 Check `log/development.log` to see the stack trace of the exception causing the request to fail. 
 
-#### Error Message in Pageflow Editor during Processing Step 
+#### Error Message in Pageflow Editor during Image Processing Step 
 
 Check `log/jobs/development/resize.log` to see why the job failed.
 
