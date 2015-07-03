@@ -44,6 +44,8 @@ Check `log/development.log` to see the stack trace of the exception causing the 
 
 Check `log/jobs/development/resize.log` to see why the job failed.
 
+* Ensure that ImageMagick is installed.
+
 ## Upgrading Pageflow
 
 #### Missing Translations in Editor
