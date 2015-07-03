@@ -10,4 +10,4 @@ In the Pageflow initializer add change the `zencoder_options` hash to include th
 ```
 After restarting the resque workers, Pageflow will tell Zencoder to copy the output files to the specified location IN ADDITION to pushing them to S3. Changing the `s3_alias_host_alias` setting, you can deliver encoded files directly from your server. You can also configure CDNs to use your own server as origin instead of S3.
 
-Note that, at the moement, there is no way to disable file output to S3 completeley.
+Note that, at the moment, there is no way to disable file output to S3 completeley.
