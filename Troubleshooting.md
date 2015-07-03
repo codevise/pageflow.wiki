@@ -32,6 +32,14 @@ Some versions of Devise seem to generate a migration without a file extension. W
 
 Check `log/development.log` to see the stack trace of the exception causing the request to fail. 
 
+* `Errno::ECONNREFUSED in Pageflow::Editor::FilesController#create`
+
+  Check that you have used a valid `s3_host_name` in Pageflow's `paperclip_s3_default_options` setting.
+  In particular, ensure that you are not using an `s3-website.` endpoint. Those are only for serving 
+  files from the bucket via HTTP - not for API access. See the 
+  [AWS list of regions and enpoints](http://docs.aws.amazon.com/general/latest/gr/rande.html#s3_region)
+  for possible values.
+
 #### Error Message in Pageflow Editor during Image Processing Step 
 
 Check `log/jobs/development/resize.log` to see why the job failed.
