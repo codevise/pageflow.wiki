@@ -30,10 +30,10 @@ Hint: Its better to use dashes `-` than dots `.`. Dots can cause trouble when us
 
 ### Bucket Configuration
 
-* Add the permissions `View` for `Everyone` for both buckets.
+* Add the permissions `List` for `Everyone` for both buckets.
   * Go to Properties -> Permission
   * Click "Add more permissions"
-  * Selecy "Everyone" from drop-down and click "View"
+  * Selecy "Everyone" from drop-down and click "List"
   * Save  
 * Configure static website hosting for each bucket.
   * Go to Properties -> Static Website Hosting  
