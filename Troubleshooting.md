@@ -32,7 +32,7 @@ Some versions of Devise seem to generate a migration without a file extension. W
 
 Check `log/development.log` to see the stack trace of the exception causing the request to fail. 
 
-* `Errno::ECONNREFUSED in Pageflow::Editor::FilesController#create`
+* `Errno::ECONNREFUSED in Pageflow::Editor::FilesController#create` or hangs at `[paperclip] saving ...`
 
   Check that you have used a valid `s3_host_name` in Pageflow's `paperclip_s3_default_options` setting.
   In particular, ensure that you are not using an `s3-website.` endpoint. Those are only for serving 
