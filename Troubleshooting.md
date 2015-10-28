@@ -40,6 +40,8 @@ Check `log/development.log` to see the stack trace of the exception causing the 
   [AWS list of regions and enpoints](http://docs.aws.amazon.com/general/latest/gr/rande.html#s3_region)
   for possible values.
 
+  Make sure to restart your resque workers after changing the Paperclip configuration.
+
 #### Error Message in Pageflow Editor during Image Processing Step 
 
 Check `log/jobs/development/resize.log` to see why the job failed.
