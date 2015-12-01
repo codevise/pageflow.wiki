@@ -1,12 +1,21 @@
 Translations can be edited directly on 
 [LocaleApp](http://www.localeapp.com) projects. Changes are pulled into the repository by the maintainers on a regular basis. Support for new languages can also be added there.
 
-If you want to help translate Pageflow to a new language:
+## Locales for Published Entries
 
-* [Open an issue](https://github.com/codevise/pageflow/issues) in the `pageflow` project so progress can be tracked and other possible contributors take notice of your effort.
-* Provide translations for all of the below Pageflow projects. Pageflow is composed of a number of gems. Only after all gems have been translated can a language be added to the list of supported translations. 
+All translations that are used in published entries come from a shared gem:
 
+* codevise/pageflow-public-i18n - [LocaleApp](http://www.localeapp.com/projects/8793), [GitHub](https://github.com/codevise/pageflow-public-i18n)
+
+That way, it's easy to add a new locale without having to translate all of plugins separately. If you want to help translate Pageflow to a new language:
+
+* [Open an issue](https://github.com/codevise/pageflow-public-i18n/issues) in the `pageflow-public-i18n` project so progress can be tracked and other possible contributors take notice of your effort.
+* Provide translations for all keys inside the [LocaleApp project](http://www.localeapp.com/projects/8793).
 **List of LocaleApp Projects**
+
+## Locales for the Admin and Editor
+
+All other translations are stored in plugin specific LocapeApp projects.  
 
 * codevise/pageflow - [LocaleApp](http://www.localeapp.com/projects/7829), [GitHub](https://github.com/codevise/pageflow)
 * codevise/pageflow-before-after - [LocaleApp](http://www.localeapp.com/projects/7821), [GitHub](https://github.com/codevise/pageflow-before-after)
