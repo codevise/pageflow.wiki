@@ -1,7 +1,7 @@
 Translations can be edited directly on 
 [LocaleApp](http://www.localeapp.com) projects. Changes are pulled into the repository by the maintainers on a regular basis. Support for new languages can also be added there.
 
-## Locales for Published Entries
+### Locales for Published Entries
 
 All translations that are used in published entries come from a shared gem:
 
@@ -13,7 +13,7 @@ That way, it's easy to add a new locale without having to translate all of plugi
 * Provide translations for all keys inside the [LocaleApp project](http://www.localeapp.com/projects/8793).
 **List of LocaleApp Projects**
 
-## Locales for the Admin and Editor
+### Locales for the Admin and Editor
 
 All other translations are stored in plugin specific LocapeApp projects.  
 
