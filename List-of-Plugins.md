@@ -13,10 +13,15 @@ Pageflow can be extended by additional plugins, which come as separate Ruby gems
 * [codevise/pageflow-embedded-video](https://github.com/codevise/pageflow-embedded-video)
 
   Embed YouTube and Vimeo videos in a page.
+
 * [codevise/pageflow-external-links](https://github.com/codevise/pageflow-external-links)
 
   Link to external sites with a horizontally scrollable list of boxes each containing
   thumbnails, a title and a description text.
+
+* [codevise/pageflow-linkmap-page](https://github.com/codevise/pageflow-linkmap-page)
+
+  Panorama images and videos with clickable hotspot areas.
 
 * [codevise/pageflow-panorama](https://github.com/codevise/pageflow-panorama)
 
