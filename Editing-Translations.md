@@ -15,7 +15,7 @@ That way, it's easy to add a new locale without having to translate all of plugi
 
 ### Locales for the Admin and Editor
 
-All other translations are stored in plugin specific LocapeApp projects.  
+All other translations are stored in plugin specific LocapeApp projects:
 
 * codevise/pageflow - [LocaleApp](http://www.localeapp.com/projects/7829), [GitHub](https://github.com/codevise/pageflow)
 * codevise/pageflow-before-after - [LocaleApp](http://www.localeapp.com/projects/7821), [GitHub](https://github.com/codevise/pageflow-before-after)
