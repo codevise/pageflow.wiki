@@ -17,8 +17,6 @@ PageflowExample::Application.routes.draw do
   constraints HostConstraint.new do
     devise_for :users, ActiveAdmin::Devise.config
     ActiveAdmin.routes(self)
-
-    root :to => redirect('/admin')
   end
 
   Pageflow.routes(self)
@@ -29,3 +27,5 @@ Finally, in the Pageflow initializer, activate the constraint for the editor rou
 ```ruby
   config.editor_route_constraint = HostConstraint.new
 ```
+
+**Note**: Pageflow will use the redirect URL of themings with matching CNAME or display a 404 page for requests outside the route constraint. 
