@@ -12,7 +12,3 @@ Pageflow defines a couple of placeholder partial templates, which can be overwri
   Available local variables: `entry`
 
   Define to supply a custom header template for public entry pages.
-
-* **`layouts/pageflow/_meta_tags.html.erb`**
-
-  Define to add custom meta tags to the `<head>` element of public entry pages.
