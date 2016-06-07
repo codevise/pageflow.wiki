@@ -40,3 +40,13 @@ Pageflow can be extended by additional plugins, which come as separate Ruby gems
 * [codevise/pageflow-new-pages-box](https://github.com/codevise/pageflow-new-pages-box)
 
   Display recently added pages in an info box.
+
+* [codevise/pageflow-parent-page-box](https://github.com/codevise/pageflow-parent-page-box)
+
+  Display a box at the left margin to navigate to parent storyline.
+
+# Editor Enhancements
+
+* [codevise/pageflow-sitemap](https://github.com/codevise/pageflow-sitemap)
+
+  Interactive storyline visualization inside the editor.
