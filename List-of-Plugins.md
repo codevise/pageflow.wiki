@@ -31,6 +31,10 @@ Pageflow can be extended by additional plugins, which come as separate Ruby gems
 
   Room for longer texts combined with a banner image.
 
+* [codevise/pageflow-timelime-page](https://github.com/codevise/pageflow-timeline-page)
+
+  Link to pages inside the entry with a ollage of thumbnails.
+
 #### Widget Types
 
 * [codevise/pageflow-progress-navigation-bar](https://github.com/codevise/pageflow-progress-navigation-bar)
