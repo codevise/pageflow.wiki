@@ -19,5 +19,16 @@ You need to make sure the most recent migrations are applied to your database. H
     bundle exec rake pageflow:install:migrations # Copies pageflow migrations to db/migrate
     bundle exec rake db:migrate
 
+### Changing the asset version
+
+New versions contain updated locale files for `i18n-js`. The most bulletproof way to incorporate all new translations is to change your asset version. This will recompile all assets once you deploy.
+
+```ruby
+# config/initializers/assets.rb
+
+# When updating Pageflow, update the assets version as well. It will force a refresh for i18n-js.
+Rails.application.config.assets.version = '0.x'
+```
+
 Now restart your app.
     
