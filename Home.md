@@ -17,8 +17,7 @@ Welcome to the Pageflow Wiki.
 ## Extending Pageflow
 
 * [[List of Plugins]]
-* Creating new Page Types (Coming soon)
-* [Creating Custom Themes](https://github.com/codevise/pageflow/blob/master/doc/creating_themes.md)
+* [Creating Plugins and Themes](https://github.com/codevise/pageflow/blob/master/doc/index.md)
 * [[Customizing Views]]
 
 ## Contributing to Pageflow
