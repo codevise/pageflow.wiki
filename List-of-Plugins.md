@@ -49,6 +49,10 @@ Pageflow can be extended by additional plugins, which come as separate Ruby gems
 
   Display a box at the left margin to navigate to parent storyline.
 
+* [scrollytelling/scrollytelling-pageflow-navigation](https://github.com/scrollytelling/scrollytelling-pageflow-navigation)
+
+  A navigation bar representing pages as dots.
+
 #### Editor Enhancements
 
 * [codevise/pageflow-sitemap](https://github.com/codevise/pageflow-sitemap)
