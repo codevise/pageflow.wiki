@@ -15,7 +15,7 @@ When creating a pull request that introduces new translation keys, it is importa
             my_new_key: "Eine Übersetzung"
 
 * Use the decomposed gem name as a key prefix, i.e. if you are adding a translation key for the `pageflow-external-links` gem, add keys of the form `pageflow.external_links.some_key`.
-* If a formerly used key is no longer needed, add entries of the form to both translation files: 
+* If a formerly used key is no longer needed, add entries of the following form to both translation files: 
 
         # config/locales/new/my_feature.en.yml
         en:
