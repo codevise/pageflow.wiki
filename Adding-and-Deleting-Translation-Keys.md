@@ -15,6 +15,14 @@ When creating a pull request that introduces new translation keys, it is importa
             my_new_key: "Eine Übersetzung"
 
 * Use the decomposed gem name as a key prefix, i.e. if you are adding a translation key for the `pageflow-external-links` gem, add keys of the form `pageflow.external_links.some_key`.
+* If a formerly used key is no longer needed, add entries of the form to both translation files: 
+
+        # config/locales/new/my_feature.en.yml
+        en:
+          pageflow:
+            some_key: "DELETED"
+
+  That way they are easy to spot on LocaleApp after import. 
 
 After your pull request has been merged, keys from your yaml file will eventually be imported into the LocaleApp project by one of the maintainers. Once translation files have been updated, the `new` directory will be removed.
 
