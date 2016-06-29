@@ -32,4 +32,4 @@ Welcome to the Pageflow Wiki.
 **Localization**
 
 * [[Editing Translations]]
-* [[Adding new Translation Keys]]
+* [[Adding and Deleting Translation Keys]]
