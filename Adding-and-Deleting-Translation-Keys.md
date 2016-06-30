@@ -1,4 +1,4 @@
-When creating a pull request that introduces new translation keys, it is important that the new keys will eventually be added to the corresponding [LocaleApp](http://localapp.com) project of the repository.
+When creating a pull request that introduces new translation keys, it is important that the new keys will eventually be added to the corresponding [LocaleApp](http://localeapp.com) project of the repository.
 
 ### Translations for the Editor/Admin
  
