@@ -22,6 +22,13 @@ your branch to update the pull request.
 Once the pull request is merged [[update your fork|Updating your Fork]].
 `master` will now include your changes.
 
+If you want to apply your local changes to gems without `bundle update` 
+you can specify `path` in gemfile:
+
+
+     gem 'pageflow-support', path: 'your/path'
+
+
 There are some more guidelines to follow, depending on what kind of pull 
 requests you make:
 
