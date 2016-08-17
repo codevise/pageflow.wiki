@@ -12,7 +12,7 @@ Please always carefully review the [CHANGELOG](https://github.com/codevise/pagef
     $EDITOR Gemfile # Increase Pageflow version
     bundle update pageflow
 
-If the Pageflow entry inside the `Gemfile` does not have a version constrains (i.e. it just says `gem 'pageflow'`), you can skip the second step.
+If the Pageflow entry inside the `Gemfile` does not have a version constrains (i.e. it just says `gem 'pageflow'`), you call `bundle update pageflow` without editing the `Gemfile`.
 
 ### Database Migrations
 
