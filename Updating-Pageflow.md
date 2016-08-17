@@ -12,6 +12,8 @@ Please always carefully review the [CHANGELOG](https://github.com/codevise/pagef
     $EDITOR Gemfile # Increase Pageflow version
     bundle update pageflow
 
+If the Pageflow entry inside the `Gemfile` does not have a version constrains (i.e. it just says `gem 'pageflow'`), you can skip the second step.
+
 ### Database Migrations
 
 You need to make sure the most recent migrations are applied to your database. Here's the full process
@@ -27,8 +29,10 @@ New versions contain updated locale files for `i18n-js`. The most bulletproof wa
 # config/initializers/assets.rb
 
 # When updating Pageflow, update the assets version as well. It will force a refresh for i18n-js.
-Rails.application.config.assets.version = '0.x'
+Rails.application.config.assets.version = '1.x'
 ```
+
+Here `x` is a placeholder for the number you are supposed to increase. 
 
 Now restart your app.
     
