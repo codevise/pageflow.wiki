@@ -16,9 +16,12 @@ If the Pageflow entry inside the `Gemfile` does not have a version constrains (i
 
 ### Database Migrations
 
-You need to make sure the most recent migrations are applied to your database. Here's the full process
+You need to make sure the most recent migrations are applied to your database. Here's the full process:
 
-    bundle exec rake pageflow:install:migrations # Copies pageflow migrations to db/migrate
+    bundle exec rake railties:install:migrations 
+
+This copies new migrations from Pageflow and its plugins to the `db/migrate` directory inside your app. Then run:
+
     bundle exec rake db:migrate
 
 ### Changing the asset version
