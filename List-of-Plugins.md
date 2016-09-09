@@ -45,6 +45,10 @@ Pageflow can be extended by additional plugins, which come as separate Ruby gems
 
   Display recently added pages in an info box.
 
+* [codevise/pageflow-outline-navigation-bar](https://github.com/codevise/pageflow-outline-navigation-bar)
+
+  An alternative navigation bar which displays chapter titles.
+
 * [codevise/pageflow-parent-page-box](https://github.com/codevise/pageflow-parent-page-box)
 
   Display a box at the left margin to navigate to parent storyline.
