@@ -28,5 +28,6 @@ All other translations are stored in plugin specific LocapeApp projects:
 * codevise/pageflow-panorama - [LocaleApp](http://www.localeapp.com/projects/7824), [GitHub](https://github.com/codevise/pageflow-panorama)
 * codevise/pageflow-outline-navigation-bar - [LocaleApp](https://www.localeapp.com/projects/9513), [GitHub](https://github.com/codevise/pageflow-outline-navigation-bar)
 * codevise/pageflow-progress-navigation-bar - [LocaleApp](http://www.localeapp.com/projects/7826), [GitHub](https://github.com/codevise/pageflow-progress-navigation-bar)
+* codevise/pageflow-sitemap - [LocaleApp](https://www.localeapp.com/projects/9017), [GitHub](https://github.com/codevise/pageflow-sitemap)
 * codevise/pageflow-text-page - [LocaleApp](http://www.localeapp.com/projects/7823), [GitHub](https://github.com/codevise/pageflow-text-page)
 * codevise/pageflow-timeline-page - [LocaleApp](https://www.localeapp.com/projects/8783), [GitHub](https://github.com/codevise/pageflow-timeline-page)
