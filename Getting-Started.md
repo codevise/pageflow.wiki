@@ -23,8 +23,8 @@ Get accounts for
 
 Install the following components:
 
-* [Ruby](https://www.ruby-lang.org/) 1.9.3 or higher
-* [Rails](http://rubyonrails.org/) 4.0 or 4.1
+* [Ruby](https://www.ruby-lang.org/) 2.1 or higher
+* [Rails](http://rubyonrails.org/) 4.2
 * [MySQL](http://www.mysql.com/) ([MySQL Installation Guide](http://dev.mysql.com/usingmysql/get_started.html))
 * [Redis](http://redis.io) ([Redis Quickstart Guide](http://redis.io/topics/quickstart))
 * [ImageMagick](http://www.imagemagick.org/)
@@ -37,7 +37,7 @@ Now create a new rails application that will contain Pageflow. The name `pretty_
 Pageflow will be the only component in this example-application.
 
 ```
-# rails _4.1.10_ new pretty_reports --database=mysql
+# rails _4.2.7.1_ new pretty_reports --database=mysql
 # cd pretty_reports
 ```
 Setup Pageflow as described in the [readme](https://github.com/codevise/pageflow#installation).
