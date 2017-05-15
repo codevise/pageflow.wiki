@@ -12,6 +12,12 @@ Some versions of Devise seem to generate a migration without a file extension. W
 
 **Solution**: Add `.rb` extension to `db/migrate/xxxx-devise_create_users` file.
 
+#### Install Generator Fails
+
+If you get the error message "Pageflow has not yet been configured" while running the generator, make sure you
+are running in the `development` environment. When, for example, the `RAILS_ENV` environment variable is set to
+`production`, the generator will fail. 
+
 ## Image and Media Processing
 
 #### Resque Worker cannot be Started
@@ -40,17 +46,29 @@ Check `log/development.log` to see the stack trace of the exception causing the 
   [AWS list of regions and enpoints](http://docs.aws.amazon.com/general/latest/gr/rande.html#s3_region)
   for possible values.
 
-* Zencoder failure after 4k video input
+* Uploading large files fails without output in any Rails log.
 
-  You need to [opt-in for 4k video transcoding](https://app.zencoder.com/account/subscription) at Zencoder.
-  4k video is billed at 4 times the rate of other formats (current as of March 2017)
+  Make sure your web server does not restrict the allowed size of uploads too much (i.e. configure [`client_max_body_size` for Nginx](http://nginx.org/en/docs/http/ngx_http_core_module.html#client_max_body_size)
 
 #### Error Message in Pageflow Editor during Image Processing Step 
 
 Check `log/jobs/development/resize.log` to see why the job failed.
 
 * Ensure that ImageMagick is installed.
+
 * Restart your Resque workers if you have changed the Paperclip configuration.
+
+* Ensure there are no unwanted Resque worker processes still running, that might pick up jobs and fail silently.
+  Run `ps aux | grep resque` to find such processes.
+
+#### Error Message in Pageflow Editor during Video Processing Step 
+
+Check `log/jobs/development/default.log` and `log/jobs/development/resize.log` to see why the job failed.
+
+* Zencoder failure after 4k video input
+
+  You need to [opt-in for 4k video transcoding](https://app.zencoder.com/account/subscription) at Zencoder.
+  4k video is billed at 4 times the rate of other formats (current as of March 2017)
  
 ## Upgrading Pageflow
 
