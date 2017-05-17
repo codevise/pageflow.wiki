@@ -74,7 +74,7 @@ Check `log/jobs/development/default.log` and `log/jobs/development/resize.log` t
 
 #### Bandwidth Probe Images Cannot be Found
 
-When viewing an entry, the Javascript console contains an error of the form:
+When viewing an entry, the browser console contains an error of the form:
 
     GET http://com-example-pageflow-out.s3-website-eu-west-1.amazonaws.com/bandwidth_probe_small.png?1495014184536 404 (Not Found)
 
