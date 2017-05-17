@@ -74,11 +74,11 @@ Check `log/jobs/development/default.log` and `log/jobs/development/resize.log` t
 
 #### Bandwidth Probe Images Cannot be Found
 
-When viewing an entry the Javascript console contains an error of the form:
+When viewing an entry, the Javascript console contains an error of the form:
 
     GET http://com-example-pageflow-out.s3-website-eu-west-1.amazonaws.com/bandwidth_probe_small.png?1495014184536 404 (Not Found)
 
-* Ensure the bandwidth probe files [have been placed in the S3 bucket](https://github.com/codevise/pageflow/wiki/Setting-up-External-Services#bucket-configuration)
+* Ensure the bandwidth probe files [have been placed in the S3 bucket](https://github.com/codevise/pageflow/wiki/Setting-up-External-Services#bandwidth-detection)
 
 * If the bucket name in the URL does not match your current configuration, recompile the assets.
   URLs are written to Javascript during asset precompilation. Therefore configuration changes do not take 
