@@ -70,6 +70,18 @@ Check `log/jobs/development/default.log` and `log/jobs/development/resize.log` t
   You need to [opt-in for 4k video transcoding](https://app.zencoder.com/account/subscription) at Zencoder.
   4k video is billed at 4 times the rate of other formats (current as of March 2017)
 
+## Server Side Rendering
+
+#### Missing Precompiled Assets
+
+Trying to display an entry results in an error message:
+
+    ActionView::Template::Error: No compiled asset for react-server.js, was it precompiled?
+
+**Solution**: In `config/initializers/assets.rb` add the following line:
+
+    Rails.application.config.assets.precompile += %w(react-server.js components.js)
+
 ## Browser Console Error Messages
 
 #### Bandwidth Probe Images Cannot be Found
