@@ -68,8 +68,6 @@ The following files have to be placed in the Output ("-out") bucket:
   * [app/assets/images/pageflow/bandwidth_probe_large.png](https://raw.githubusercontent.com/codevise/pageflow/master/app/assets/images/pageflow/bandwidth_probe_large.png)
   * [app/assets/images/pageflow/bandwidth_probe_small.png](https://raw.githubusercontent.com/codevise/pageflow/master/app/assets/images/pageflow/bandwidth_probe_small.png).
 
-You will have to make these files publicly available. In the AWS Management Console, you can right-click them and choose 'Make Public'.
-
 ### Configuring Paperclip
 
 Pageflow uses the [Paperclip](https://github.com/thoughtbot/paperclip/) gem, to upload files to S3. Edit the `paperclip_s3_default_options` settings in `config/initializers/pageflow.rb`:
