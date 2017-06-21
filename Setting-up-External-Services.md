@@ -30,22 +30,34 @@ Hint: Its better to use dashes `-` than dots `.`. Dots can cause trouble when us
 
 ### Bucket Configuration
 
-* Add the permissions `List` for `Everyone` for both buckets.
-  * Go to Properties -> Permission
-  * Click "Add more permissions"
-  * Select "Everyone" from drop-down and click "List"
-  * Save  
 * Configure static website hosting for each bucket.
   * Go to Properties -> Static Website Hosting  
   * Click "Enable Static Website Hosting".
   * Enter arbitrary string into the field "Index Document" (i.e. "foo", you can't save without this)
   * Click "Save"
 * Grant Zencoder access to the buckets by adding the [[Zencoder Bucket Policies]].
+  * Our policies also enable public read access to your bucket. This is required.
   * Go to Properties -> Permissions.
   * Click "Edit bucket policy".
   * Copy the correct JSON snippet from [[Zencoder Bucket Policies]] (Main or Output)
   * Replace the \<main bucket\> or \<output bucket\> placeholders with the full bucket name.
   * Click "Save"
+* If you host stories under a CNAME, you need to enable Cross Origin Resource Sharing (CORS).
+  * Still in the Permissions screen, click _CORS Configuration_.
+  * Paste the code below. This grants everyone GET requests, which is what Pageflow needs.
+
+```
+<CORSConfiguration xmlns="http://s3.amazonaws.com/doc/2006-03-01/">
+    <CORSRule>
+        <AllowedOrigin>*</AllowedOrigin>
+        <AllowedMethod>GET</AllowedMethod>
+        <MaxAgeSeconds>28800</MaxAgeSeconds>
+        <AllowedHeader>*</AllowedHeader>
+    </CORSRule>
+</CORSConfiguration>
+```
+
+You can tweak these rules if you want to. See the [Amazon Developer Guide](https://docs.aws.amazon.com/AmazonS3/latest/dev/cors.html#how-do-i-enable-cors).
 
 ### Bandwidth Detection
 
@@ -113,4 +125,3 @@ Create three distributions:
 
 Configure CNAMES and make sure they are used in `config/initializers/pageflow.rb` as `s3_host_alias` in production mode.
 Please see the inline docs and examples in `config/initializers/pageflow.rb`.
-
