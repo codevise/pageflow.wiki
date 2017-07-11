@@ -13,6 +13,7 @@ Welcome to the Pageflow Wiki.
 * [[Advanced CDN Configuration]]
 * [[Setting up Routing Constraints]]
 * [[Using the Nginx Upload Module]]
+* [[Distributing Resque Workers]]
 
 ## Extending Pageflow
 
