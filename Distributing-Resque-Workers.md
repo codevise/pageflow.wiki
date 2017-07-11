@@ -1,4 +1,4 @@
-Pageflow supports running Resque workers on multiple hosts. This can help to reduce the load on the host running the web server. Since file uploads are processed in Resque jobs, you need to make sure that files inside the `Pageflow.config.paperclip_filesystem_root` directory are available on the Resque worker's host. 
+Pageflow supports running Resque workers on multiple hosts. This can help to reduce the load on the host running the web server. Since uploaded files are processed in Resque jobs, you need to make sure that files inside the `Pageflow.config.paperclip_filesystem_root` directory are available on the Resque worker's host. 
 
 You can use one of the following options to synchronize files between hosts:
 
