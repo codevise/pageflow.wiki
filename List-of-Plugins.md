@@ -57,6 +57,10 @@ Pageflow can be extended by additional plugins, which come as separate Ruby gems
 
   A navigation bar representing pages as dots.
 
+* [scrollytelling/pageflow-oembed](https://github.com/scrollytelling/pageflow-oembed)
+
+  Automatically change links into embedded content (such as Spotify Player or Embedded Tweet) when possible.
+
 #### Editor Enhancements
 
 * [codevise/pageflow-sitemap](https://github.com/codevise/pageflow-sitemap)
