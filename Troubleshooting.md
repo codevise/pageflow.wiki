@@ -103,3 +103,7 @@ When viewing an entry, the browser console contains an error of the form:
 Sometimes, after updating the `pageflow` gem or installing a new page type, missing translations appear inside the editor. This is caused by the `i18n-js` gem not picking up new translations. See the discussion in issue [#100](https://github.com/codevise/pageflow/issues/100) for some background.
 
 **Solution**: Remove the sprockets cache directory located at `tmp/cache/assets/development/sprocket` and restart your app.
+
+#### Missing Assets in Development
+
+Sometimes in `development` environment, Sprockets does not pick up changes in asset files, even though the `require`s match. A quickfix is to change something in the root js within your app that uses the `pageflow` gem or directly within the gem. Then save, reload page, change back, and Sprockets should pick up changes.
