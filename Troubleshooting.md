@@ -20,6 +20,10 @@ are running in the `development` environment. When, for example, the `RAILS_ENV`
 
 ## Image and Media Processing
 
+#### Processing Progress in the Editor appears to be Stuck
+
+* Ensure Resque worker and Resque scheduler processes are running. See ["Running Pageflow" section](https://github.com/codevise/pageflow#running-pageflow) in README on how to start all required processes.
+
 #### Resque Worker cannot be Started
 
 * `Error connecting to Redis on localhost:6379` when running `rake resque:work`
@@ -60,6 +64,10 @@ Check `log/jobs/development/resize.log` to see why the job failed.
 
 * Ensure there are no unwanted Resque worker processes still running, that might pick up jobs and fail silently.
   Run `ps aux | grep resque` to find such processes.
+
+#### Error Message in Pageflow Editor during Upload to S3 Step
+
+Check `log/jobs/development/slow.log` to see why the job failed.
 
 #### Error Message in Pageflow Editor during Video Processing Step 
 
