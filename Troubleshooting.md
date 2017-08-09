@@ -20,7 +20,7 @@ are running in the `development` environment. When, for example, the `RAILS_ENV`
 
 ## Image and Media Processing
 
-#### Processing Progress in the Editor Appears to be Stuck
+#### Processing Progress in the Pageflow Editor Appears to be Stuck
 
 * Ensure Resque worker and Resque scheduler processes are running. See ["Running Pageflow" section](https://github.com/codevise/pageflow#running-pageflow) in README on how to start all required processes.
 
