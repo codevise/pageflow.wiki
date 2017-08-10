@@ -5,7 +5,7 @@ Welcome to the Pageflow Wiki.
 * [[Getting Started]]
 * [[Updating Pageflow]]
 * [[The Install Generator in Detail]]
-* [[Setting up External Services]]
+* [Setting up External Services](https://github.com/codevise/pageflow/blob/master/doc/setting_up_external_services.md)
 * [[Troubleshooting]]
 
 ## Advanced Configuration 
