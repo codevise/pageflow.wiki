@@ -31,3 +31,4 @@ All other translations are stored in plugin specific LocapeApp projects:
 * codevise/pageflow-sitemap - [LocaleApp](https://www.localeapp.com/projects/9017), [GitHub](https://github.com/codevise/pageflow-sitemap)
 * codevise/pageflow-text-page - [LocaleApp](http://www.localeapp.com/projects/7823), [GitHub](https://github.com/codevise/pageflow-text-page)
 * codevise/pageflow-timeline-page - [LocaleApp](https://www.localeapp.com/projects/8783), [GitHub](https://github.com/codevise/pageflow-timeline-page)
+* codevise/pageflow-vr - [LocaleApp](https://www.localeapp.com/projects/9861), [GitHub](https://github.com/codevise/pageflow-vr)
