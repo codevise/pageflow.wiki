@@ -35,6 +35,10 @@ Pageflow can be extended by additional plugins, which come as separate Ruby gems
 
   Link to pages inside the entry with a ollage of thumbnails.
 
+* [codevise/vr](https://github.com/codevise/vr)
+
+  Embed 360° videos using Google vrview.
+
 #### Widget Types
 
 * [codevise/pageflow-progress-navigation-bar](https://github.com/codevise/pageflow-progress-navigation-bar)
