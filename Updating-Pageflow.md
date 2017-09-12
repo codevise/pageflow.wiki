@@ -2,7 +2,7 @@ When moving your project to a newer version of the Pageflow gem, there are a cou
 
 ### Read the CHANGELOG
 
-Pageflow is still in a `0.x` version. We plan to follow [semantic versioning](http://semver.org) once we have reached `1.0`. For now we'll increase the patch level for bug fix releases and the minor version whenever (possibly breaking) functional changes or enhancements occur.
+See Pageflow's [versioning policy](https://github.com/codevise/pageflow/blob/master/doc/versioning_policy.md) for details on which changes to expect in which version updates.
 
 Please always carefully review the [CHANGELOG](https://github.com/codevise/pageflow/blob/master/CHANGELOG.md) for additional instructions before updating.
 
@@ -11,8 +11,6 @@ Please always carefully review the [CHANGELOG](https://github.com/codevise/pagef
     cd my_pageflow_app
     $EDITOR Gemfile # Increase Pageflow version
     bundle update pageflow
-
-If the Pageflow entry inside the `Gemfile` does not have a version constrains (i.e. it just says `gem 'pageflow'`), you call `bundle update pageflow` without editing the `Gemfile`.
 
 ### Database Migrations
 
@@ -37,5 +35,5 @@ Rails.application.config.assets.version = '1.x'
 
 Here `x` is a placeholder for the number you are supposed to increase. 
 
-Now restart your app.
+Now restart your app and the Resque workers.
     
