@@ -26,7 +26,7 @@ If you want to apply your local changes to gems without `bundle update`
 you can specify `path` in gemfile:
 
 
-     gem 'pageflow-support', path: 'your/path'
+     gem 'pageflow', path: 'your/path/to/pageflow'
 
 
 There are some more guidelines to follow, depending on what kind of pull 
