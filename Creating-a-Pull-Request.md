@@ -32,4 +32,4 @@ you can specify `path` in gemfile:
 There are some more guidelines to follow, depending on what kind of pull 
 requests you make:
 
-* [[Adding new Translation Keys]]
+* [[Adding and Deleting Translation Keys]]
