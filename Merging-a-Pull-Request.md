@@ -50,7 +50,7 @@ If `lib/pageflow/version.rb` does not yet track the next major version, invoke t
 
 Create a stable branch for the previous major version. Assuming last released version is 12.10.2
 
-    $ git branch v12-x-stable v12-1-stable
+    $ git branch v12-x-stable v12-10-stable
     $ git push upstream v12-x-stable
 
 The `v12-x-stable` can be used to backport features in case there should ever be a 12.11.0 release.
