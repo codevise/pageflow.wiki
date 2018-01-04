@@ -34,9 +34,15 @@ Welcome to the Pageflow Wiki.
 ### GitHub Workflow
 
 * [[Working on a Pull Request]]
-* [[Merging a Pull Request]]
 
 ### Localization
 
 * [[Editing Translations]]
 * [[Adding and Deleting Translation Keys]]
+
+## Maintaining Pageflow
+
+* [[Merging a Pull Request]]
+* [[Updating the Changelog]]
+* [[Updating Locales]]
+* [[Publishing a Release]]
