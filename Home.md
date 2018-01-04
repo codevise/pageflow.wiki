@@ -33,6 +33,7 @@ Welcome to the Pageflow Wiki.
 ### GitHub Workflow
 
 * [[Working on a Pull Request]]
+* [[Merging a Pull Request]]
 
 ### Localization
 
