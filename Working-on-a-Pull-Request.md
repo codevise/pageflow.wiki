@@ -20,4 +20,4 @@ The last two steps repeat until the pull request is merged or closed.
 
 * Do not modify locale files like `config/locales/en.yml`. Instead follow the [instructions for adding and deleting translation keys](https://github.com/codevise/pageflow/wiki/Adding-and-Deleting-Translation-Keys).
 
-
+* There should be no Hound warnings. The linter config is work in progress, though. So do not blindly follow suggestions. Suggest a linter config change where it makes sense.
