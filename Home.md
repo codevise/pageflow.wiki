@@ -14,6 +14,7 @@ Welcome to the Pageflow Wiki.
 * [[Setting up Routing Constraints]]
 * [Using the Nginx Upload Module](https://github.com/codevise/pageflow/blob/master/doc/using_the_nginx_upload_module.md)
 * [[Distributing Resque Workers]]
+* [[App Maintenance]]
 
 ## Extending Pageflow
 
