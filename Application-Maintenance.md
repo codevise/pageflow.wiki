@@ -1,5 +1,3 @@
-# Maintenance
-
 Tasks that may be performed in Pageflow host applications
 
 ## Remove unneeded auto snapshots
