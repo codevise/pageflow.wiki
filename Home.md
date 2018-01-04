@@ -23,14 +23,18 @@ Welcome to the Pageflow Wiki.
 
 ## Contributing to Pageflow
 
-**Git Workflow**
+### Git Workflow
 
 * [[Setting up a Fork]]
 * [[Updating your Fork]]
 * [[Creating a Pull Request]]
 * [[Reviewing a Pull Request]]
 
-**Localization**
+### GitHub Workflow
+
+* [[Working on a Pull Request]]
+
+### Localization
 
 * [[Editing Translations]]
 * [[Adding and Deleting Translation Keys]]
