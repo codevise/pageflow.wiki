@@ -24,6 +24,9 @@ Welcome to the Pageflow Wiki.
 
 ## Contributing to Pageflow
 
+See the [Contributing section](./doc/index.md#contributing) in the guides list for 
+instructions on how to setup your development environment.
+
 ### Git Workflow
 
 * [[Setting up a Fork]]
