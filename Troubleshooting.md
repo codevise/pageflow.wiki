@@ -50,6 +50,11 @@ Check `log/development.log` to see the stack trace of the exception causing the 
   [AWS list of regions and enpoints](http://docs.aws.amazon.com/general/latest/gr/rande.html#s3_region)
   for possible values.
 
+* `NoMethodError (protected method around_validation called for #<StateMachine::Machine:0x007ffdc463f960>`
+
+  Rails 4.2/Pageflow 12.x: Make sure you are using the fork of the `state_machine` gem found at 
+  `https://github.com/codevise/pageflow` as described in the install instructions.
+
 * Uploading large files fails without output in any Rails log.
 
   Make sure your web server does not restrict the allowed size of uploads too much (i.e. configure [`client_max_body_size` for Nginx](http://nginx.org/en/docs/http/ngx_http_core_module.html#client_max_body_size)
