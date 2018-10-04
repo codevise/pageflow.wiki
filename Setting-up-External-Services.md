@@ -1,0 +1,1 @@
+see https://github.com/codevise/pageflow/blob/master/doc/setting_up_external_services.md
