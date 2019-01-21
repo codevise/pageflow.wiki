@@ -17,4 +17,6 @@ The task creates a stable branch and an additional commit that bumps the minor v
 
      $ git push upstream 12-1-stable # replace 12-1 by the correct minor version
      $ git push upstream master
+
+Close the GitHub milestone for the version you just released and create a GitHub milestone for the next minor version. 
      
