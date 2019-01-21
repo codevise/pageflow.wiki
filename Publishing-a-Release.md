@@ -1,3 +1,5 @@
+Make sure the changelog is up to date (see [[Updating the Changelog]]).
+
 Pageflow uses Rake tasks provided by the [semmy](https://github.com/tf/semmy) gem:
 
     $ bundle exec rake release:prepare
