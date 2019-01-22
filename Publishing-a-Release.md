@@ -4,6 +4,8 @@ Pageflow uses Rake tasks provided by the [semmy](https://github.com/tf/semmy) ge
 
     $ bundle exec rake release:prepare
 
+In case `release:prepare` fails due to translations left in `config/locales/new`, [Update the locales](https://github.com/codevise/pageflow/wiki/Updating-Locales) in localeapp first and then try again
+
 Check the automatically made changes, then run:
 
     $ bundle exec rake release[upstream]
