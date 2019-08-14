@@ -61,7 +61,7 @@ Check `log/development.log` to see the stack trace of the exception causing the 
 
 #### Error Message in Pageflow Editor during Image Processing Step 
 
-Check `log/jobs/development/resize.log` to see why the job failed.
+Check log entries prefixed with `[ActiveJob]` in`log/development.log` to see why the job failed.
 
 * Ensure that ImageMagick is installed.
 
@@ -72,11 +72,11 @@ Check `log/jobs/development/resize.log` to see why the job failed.
 
 #### Error Message in Pageflow Editor during Upload to S3 Step
 
-Check `log/jobs/development/slow.log` to see why the job failed.
+Check log entries prefixed with `[ActiveJob]` in`log/development.log` to see why the job failed.
 
 #### Error Message in Pageflow Editor during Video Processing Step 
 
-Check `log/jobs/development/default.log` and `log/jobs/development/resize.log` to see why the job failed.
+Check log entries prefixed with `[ActiveJob]` in`log/development.log` to see why the job failed.
 
 * Zencoder failure after 4k video input
 
