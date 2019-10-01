@@ -40,7 +40,7 @@ are running in the `development` environment. When, for example, the `RAILS_ENV`
 
 #### Error Message in Pageflow Editor during Upload Step
 
-File are uploaded directly to S3. So most upload related errors do not show up in the server logs.
+Files are uploaded directly to S3. So most upload related errors do not show up in the server logs.
 Instead check for errors in the browser console and make sure the [S3 bucket configuration](https://github.com/codevise/pageflow/blob/master/doc/setting_up_external_services.md#bucket-configuration) is correct.
 
 #### Error Message in Pageflow Editor during Processing Step 
