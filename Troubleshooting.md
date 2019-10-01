@@ -38,9 +38,17 @@ are running in the `development` environment. When, for example, the `RAILS_ENV`
 
   **Solution**: Make sure Redis server is running.
 
-#### Error Message in Pageflow Editor during Image Upload Step
+#### Error Message in Pageflow Editor during Upload Step
 
-Check `log/development.log` to see the stack trace of the exception causing the request to fail. 
+File are uploaded directly to S3. So most upload related errors do not show up in the server logs.
+Instead check for errors in the browser console and make sure the [S3 bucket configuration](https://github.com/codevise/pageflow/blob/master/doc/setting_up_external_services.md#bucket-configuration) is correct.
+
+#### Error Message in Pageflow Editor during Processing Step 
+
+* `NoMethodError (protected method around_validation called for #<StateMachine::Machine:0x007ffdc463f960>`
+
+  Rails 4.2/Pageflow 12.x: Make sure you are using the fork of the `state_machine` gem found at 
+  `https://github.com/codevise/pageflow` as described in the install instructions.
 
 * `Errno::ECONNREFUSED in Pageflow::Editor::FilesController#create` or hangs at `[paperclip] saving ...`
 
@@ -49,15 +57,6 @@ Check `log/development.log` to see the stack trace of the exception causing the 
   files from the bucket via HTTP - not for API access. See the 
   [AWS list of regions and enpoints](http://docs.aws.amazon.com/general/latest/gr/rande.html#s3_region)
   for possible values.
-
-* `NoMethodError (protected method around_validation called for #<StateMachine::Machine:0x007ffdc463f960>`
-
-  Rails 4.2/Pageflow 12.x: Make sure you are using the fork of the `state_machine` gem found at 
-  `https://github.com/codevise/pageflow` as described in the install instructions.
-
-* Uploading large files fails without output in any Rails log.
-
-  Make sure your web server does not restrict the allowed size of uploads too much (i.e. configure [`client_max_body_size` for Nginx](http://nginx.org/en/docs/http/ngx_http_core_module.html#client_max_body_size)
 
 #### Error Message in Pageflow Editor during Image Processing Step 
 
@@ -69,10 +68,6 @@ Check log entries prefixed with `[ActiveJob]` in`log/development.log` to see why
 
 * Ensure there are no unwanted Resque worker processes still running, that might pick up jobs and fail silently.
   Run `ps aux | grep resque` to find such processes.
-
-#### Error Message in Pageflow Editor during Upload to S3 Step
-
-Check log entries prefixed with `[ActiveJob]` in`log/development.log` to see why the job failed.
 
 #### Error Message in Pageflow Editor during Video Processing Step 
 
