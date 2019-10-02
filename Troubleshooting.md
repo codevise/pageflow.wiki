@@ -45,6 +45,8 @@ Instead check for errors in the browser console and make sure the [S3 bucket con
 
 #### Error Message in Pageflow Editor during Processing Step 
 
+Check log entries prefixed with `[ActiveJob]` in`log/development.log` to see why the job failed.
+
 * `NoMethodError (protected method around_validation called for #<StateMachine::Machine:0x007ffdc463f960>`
 
   Rails 4.2/Pageflow 12.x: Make sure you are using the fork of the `state_machine` gem found at 
