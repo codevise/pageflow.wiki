@@ -12,8 +12,6 @@ Welcome to the Pageflow Wiki.
 
 * [[Advanced CDN Configuration]]
 * [[Setting up Routing Constraints]]
-* [Using the Nginx Upload Module](https://github.com/codevise/pageflow/blob/master/doc/using_the_nginx_upload_module.md)
-* [[Distributing Resque Workers]]
 * [[Application Maintenance]]
 
 ## Extending Pageflow
