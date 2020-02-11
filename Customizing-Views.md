@@ -7,7 +7,7 @@ Pageflow defines a couple of placeholder partial templates, which can be overwri
   Rendered at the bottom of public entry pages. Place script snippets provided by your analytics service    
   in this file.
 
-* **`pageflow/entries/_header.html.erb`**
+* **`pageflow_paged/entries/_header.html.erb`**
 
   Available local variables: `entry`
 
