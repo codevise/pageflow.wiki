@@ -1,4 +1,14 @@
-Pageflow can be extended by additional plugins, which come as separate Ruby gems. See the individual projects' README files for instructions on how to install plugins into your Pageflow application. So far the following open source page types exist:
+## Entry Types
+
+Pageflow supports two different types of entries:
+
+* [Pageflow Paged](https://github.com/codevise/pageflow/tree/master/entry_types/paged) also known as "Pageflow Classic".
+
+* [Pageflow Scrolled](https://github.com/codevise/pageflow/tree/master/entry_types/paged) also known as "Pageflow Next".
+
+## Pageflow Paged Plugins
+
+Plugins for Pageflow Paged come as separate Ruby gems. See the individual projects' README files for instructions on how to install plugins into your Pageflow application.
 
 #### Page Types
 
