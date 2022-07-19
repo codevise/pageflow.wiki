@@ -1,10 +1,10 @@
 ## Entry Types
 
-Pageflow supports two different types of entries:
+Pageflow supports two different types of entries. Both are currently distributed as part of the `pageflow` gem and live in the main repository:
 
 * [Pageflow Paged](https://github.com/codevise/pageflow/tree/master/entry_types/paged) also known as "Pageflow Classic".
 
-* [Pageflow Scrolled](https://github.com/codevise/pageflow/tree/master/entry_types/paged) also known as "Pageflow Next".
+* [Pageflow Scrolled](https://github.com/codevise/pageflow/tree/master/entry_types/scrolled) also known as "Pageflow Next".
 
 ## Pageflow Paged Plugins
 
