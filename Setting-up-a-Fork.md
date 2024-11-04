@@ -4,6 +4,11 @@ create a clone on your machine:
     $ git clone git@github.com:your-account/pageflow.git
     $ cd pageflow
 
+Install dependencies:
+
+    $ bundle install
+    $ yarn install
+
 Add a remote named `upstream` to be able to pull changes from the
 `codevise/pageflow` repository:
 
