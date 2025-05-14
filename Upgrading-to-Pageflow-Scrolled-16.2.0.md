@@ -26,6 +26,12 @@ Remove entries for `webpacker` and `uglifier`from your `Gemfile` and add `shakap
 + gem 'shakapacker', '~> 7.1'
 ```
 
+Then run 
+
+```
+$ bundle install
+```
+
 and change your production environment to use `terser`:
 
 ```diff
@@ -39,6 +45,8 @@ Install Shakapacker:
 ```
 $ ./bin/rails shakapacker:install
 ```
+
+This will ask to override your `package.json` file. If you have customized the file, review the diff. Otherwise accept the change.
 
 Re-run the Pageflow Scrolled install generator and review changes:
 
