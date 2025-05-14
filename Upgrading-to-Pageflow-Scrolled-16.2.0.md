@@ -46,7 +46,27 @@ Install Shakapacker:
 $ ./bin/rails shakapacker:install
 ```
 
-This will ask to override your `package.json` file. If you have customized the file, review the diff. Otherwise accept the change.
+This will ask to override your `package.json` file. If you have customized the file, review the diff. Otherwise accept the change. In particular, make sure to restore the changes to your application's `package.json` file to depend on the `pageflow` and `pageflow-scrolled` packages which are distributed as part of the pageflow gem:
+
+```
+{
+  "scripts": {
+    "preinstall": "bundle exec rake pageflow_scrolled:create_bundle_symlinks_for_yarn"
+  },
+  "dependencies": {
+    ...
+    "pageflow": "file:.bundle/for-yarn/pageflow/package",
+    "pageflow-scrolled": "file:.bundle/for-yarn/pageflow/entry_types/scrolled/package",
+    ...
+  }
+}
+```
+
+Then run 
+
+```
+$ yarn install --force
+```
 
 Re-run the Pageflow Scrolled install generator and review changes:
 
