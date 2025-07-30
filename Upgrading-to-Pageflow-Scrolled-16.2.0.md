@@ -99,6 +99,7 @@ module.exports = function (api) {
   resultConfig.presets = [...resultConfig.presets, ...changesOnDefault.presets]
 
   return resultConfig
+}
 ```
 
 Re-run the Pageflow Scrolled install generator and review changes:
