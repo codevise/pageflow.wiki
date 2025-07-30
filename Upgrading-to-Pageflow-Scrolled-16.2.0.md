@@ -68,6 +68,39 @@ Then run
 $ yarn install --force
 ```
 
+Now you need to adapt the Babel config provided by Shakapacker for React support. Using a simplified version of the steps from Shakapacker's [customizing Babel configuration guide](https://github.com/shakacode/shakapacker/blob/v7.2.3/docs/customizing_babel_config.md#react-configuration), first run:
+
+```
+$ yarn add react@^16 react-dom@^16 @babel/preset-react
+```
+
+Remove the `babel` key from your `package.json` file and instead create or update `babel.config.js` in your repository root:
+
+```js
+// babel.config.js
+module.exports = function (api) {
+  const defaultConfigFunc = require('shakapacker/package/babel/preset.js')
+  const resultConfig = defaultConfigFunc(api)
+  const isDevelopmentEnv = api.env('development')
+  const isTestEnv = api.env('test')
+
+  const changesOnDefault = {
+    presets: [
+      [
+        '@babel/preset-react',
+        {
+          development: isDevelopmentEnv || isTestEnv,
+          useBuiltIns: true
+        } 
+      ]
+    ]
+  }
+
+  resultConfig.presets = [...resultConfig.presets, ...changesOnDefault.presets]
+
+  return resultConfig
+```
+
 Re-run the Pageflow Scrolled install generator and review changes:
 
 ```
